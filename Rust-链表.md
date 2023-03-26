@@ -1,6 +1,6 @@
 > [https://play.rust-lang.org/](https://play.rust-lang.org/)
 
-## Start Up
+## start up
 
 ```rust
 pub struct List {
@@ -18,7 +18,7 @@ pub struct Node {
 }
 ```
 
-## + new()
+## + new
 
 ```diff
 pub struct List {
@@ -40,4 +40,35 @@ pub struct Node {
 +        List { head: Link::Empty }
 +    }
 +}
+```
+
+## + push
+
+```diff
+pub struct List {
+    head: Link
+}
+
+pub enum Link {
+    Empty,
+    More(Box<Node>)
+}
+
+pub struct Node {
+    elem: i32,
+    next: Link
+}
+
+impl List {
+    fn new() -> Self {
+        List { head: Link::Empty }
+    }
+    
++    fn push(&mut self, elem: i32) {
++        self.head = Link::More(Box::new(Node {
++            elem,
++            next: std::mem::replace(&mut self.head, Link::Empty)
++        }));
++    }
+}
 ```
