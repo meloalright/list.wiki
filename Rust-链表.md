@@ -3,8 +3,17 @@
 ## Start Up
 
 ```rust
-pub enum List {
+pub struct List {
+    head: Link
+}
+
+pub enum Link {
     Empty,
-    Elem(i32, Box<List>)
+    More(Box<Node>)
+}
+
+pub struct Node {
+    elem: i32,
+    next: Link
 }
 ```
