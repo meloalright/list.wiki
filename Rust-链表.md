@@ -4,7 +4,7 @@
 
 ```rust
 pub struct List {
-    head: Link
+    head: Link // head 是真.头指针
 }
 
 pub enum Link {
