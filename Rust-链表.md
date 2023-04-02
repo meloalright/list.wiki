@@ -1,4 +1,6 @@
-> [https://play.rust-lang.org/](https://play.rust-lang.org/)
+> Course.rs: [https://course.rs/too-many-lists/intro.html](https://course.rs/too-many-lists/intro.html)
+>
+> Playground: [https://play.rust-lang.org/](https://play.rust-lang.org/)
 
 ## start up
 
