@@ -1,4 +1,4 @@
-> Course.rs: [https://course.rs/too-many-lists/intro.html](https://course.rs/too-many-lists/intro.html)
+> 糟糕的单向链表栈: [https://course.rs/too-many-lists/bad-stack/intro.html](https://course.rs/too-many-lists/bad-stack/intro.html)
 >
 > Playground: [https://play.rust-lang.org/](https://play.rust-lang.org/)
 
